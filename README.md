@@ -1,4 +1,2 @@
-# Floppy-Emulator-for-Notebook
-Floppy Emulator for Notebook, running FlashFloppy firmware
-
+# Floppy Emulator for Notebook
 This board is designed to run [FlashFloppy](https://github.com/keirf/flashfloppy) firmware.

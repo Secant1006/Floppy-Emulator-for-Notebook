@@ -37,9 +37,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 2.7,
-          "height": 4.0,
-          "width": 4.0
+          "drill": 0.0,
+          "height": 2.0,
+          "width": 1.6
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -485,7 +485,7 @@
       "plot": "gerber",
       "pos_files": "",
       "specctra_dsn": "",
-      "step": "Floppy Emulator for Notebook.step",
+      "step": "../release/3D Model/Main Board.step",
       "svg": "",
       "vrml": ""
     },
